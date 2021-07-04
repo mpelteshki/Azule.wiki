@@ -1,1 +1,1 @@
-Welcome to the Azule wiki!
+### **Installation**
