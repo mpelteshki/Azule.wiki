@@ -5,10 +5,15 @@
 
 ## **Linux**
 
-### Set the $AZULE environment variable
+### 1. Set the $AZULE environment variable
 
+zsh: echo "export AZULE=~/Azule" >> ~/.zprofile
+bash: echo "export AZULE=~/Azule" >> ~/.profile
+fish: set -gx AZULE ~/Azule
 
-### **Dependencies**
+Note: For changes to take effect, you have to restart your terminal.
+
+### 2. Dependencies
 Make sure all the listed dependencies are installed:
 `jq git curl rsync xz-utils unzip zip`
 
