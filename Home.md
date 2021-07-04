@@ -5,8 +5,11 @@
 ### 1. Set the $AZULE environment variable
 
 zsh: `echo "export AZULE=~/Azule" >> ~/.zprofile`
+
 bash: `echo "export AZULE=~/Azule" >> ~/.profile`
+
 fish: `set -gx AZULE ~/Azule`
+
 
 Note: For changes to take effect, you have to restart your terminal.
 
@@ -20,7 +23,9 @@ $AZULE/Install`
 ### 1. Set the $AZULE environment variable
 
 zsh: `echo "export AZULE=~/Azule" >> ~/.zprofile`
+
 bash: `echo "export AZULE=~/Azule" >> ~/.profile`
+
 fish: `set -gx AZULE ~/Azule`
 
 Note: For changes to take effect, you have to restart your terminal.
@@ -33,8 +38,10 @@ On Debian-based systems, you can run
 `sudo apt install jq git curl rsync xz-utils unzip zip`
 
 ### 3. Cloning and Setting Up Azule
-`git clone --recursive https://github.com/Al4ise/Azule $AZULE
-chmod +x $AZULE/Install
-$AZULE/Install`
+`git clone --recursive https://github.com/Al4ise/Azule $AZULE`
+
+`chmod +x $AZULE/Install`
+
+`$AZULE/Install`
 
 ## **iOS**
