@@ -32,10 +32,10 @@ Note: For changes to take effect, you have to restart your terminal.
 
 ### 2. Dependencies
 Make sure all the listed dependencies are installed:
-`jq git curl rsync xz-utils unzip zip`
+`jq git curl rsync xz-utils unzip zip zstd`
 
 On Debian-based systems, you can run
-`sudo apt install jq git curl rsync xz-utils unzip zip`
+`sudo apt install jq git curl rsync xz-utils unzip zip zstd`
 
 ### 3. Cloning and Setting Up Azule
 `git clone --recursive https://github.com/Al4ise/Azule $AZULE`
