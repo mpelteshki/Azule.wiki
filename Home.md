@@ -18,7 +18,8 @@ Note: For changes to take effect, you have to restart your terminal.
 chmod +x $AZULE/Install
 $AZULE/Install`
 
-## **Linux**
+## **Linux/WSL**
+Confirmed to work on Debian
 
 ### 1. Set the $AZULE environment variable
 
