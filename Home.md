@@ -14,9 +14,11 @@ fish: `set -gx AZULE ~/Azule`
 Note: For changes to take effect, you have to restart your terminal.
 
 ### 2. Cloning and Setting Up Azule
-`git clone --recursive https://github.com/Al4ise/Azule $AZULE
-chmod +x $AZULE/Install
-$AZULE/Install`
+`git clone --recursive https://github.com/Al4ise/Azule $AZULE`
+
+`chmod +x $AZULE/Install`
+
+`$AZULE/Install`
 
 ## **Linux/WSL**
 Confirmed to work on Debian
@@ -44,5 +46,3 @@ On Debian-based systems, you can run
 `chmod +x $AZULE/Install`
 
 `$AZULE/Install`
-
-## **iOS**
