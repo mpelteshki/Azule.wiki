@@ -2,7 +2,9 @@
 
 ## **MacOS**
 
-### 1. Set the $AZULE environment variable
+### 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
+
+### 2. Set the $AZULE environment variable
 
 zsh: `echo "export AZULE=~/Azule" >> ~/.zprofile`
 
@@ -13,7 +15,7 @@ fish: `set -gx AZULE ~/Azule`
 
 Note: For changes to take effect, you have to restart your terminal.
 
-### 2. Cloning and Setting Up Azule
+### 3. Cloning and Setting Up Azule
 `git clone --recursive https://github.com/Al4ise/Azule $AZULE`
 
 `chmod +x $AZULE/Install`
