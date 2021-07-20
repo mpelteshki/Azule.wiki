@@ -48,3 +48,7 @@ On Debian-based systems, you can run
 `chmod +x $AZULE/Install`
 
 `$AZULE/Install`
+
+## **iOS**
+
+### Download and Install the deb from Releases on your iOS device
