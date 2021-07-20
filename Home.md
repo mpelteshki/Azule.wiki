@@ -51,4 +51,4 @@ On Debian-based systems, you can run
 
 ## **iOS**
 
-### Download and Install the deb from Releases on your iOS device
+### Download and Install the deb from [Releases](https://github.com/Al4ise/Azule/releases/latest) on your iOS device
