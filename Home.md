@@ -55,11 +55,11 @@ Note: For changes to take effect, you have to restart your terminal.
 
 ### 3. Dependencies
 Make sure all the listed dependencies are installed:
-`jq git curl rsync xz-utils unzip zip zstd`
+`jq git curl rsync xz-utils unzip zip libc++abi-dev`
 
 On Debian-based systems, you can run:
 ```
-sudo apt install jq git curl rsync xz-utils unzip zip zstd
+sudo apt install jq git curl rsync xz-utils unzip zip libc++abi-dev
 ```
 
 ### 4. Setup Azule
