@@ -4,51 +4,83 @@
 
 ### 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
 
-### 2. Set the $AZULE environment variable
+### 2. Clone Azule to your home directory
+```
+git clone https://github.com/Al4ise/Azule ~/Azule
+```
 
-zsh: `echo "export AZULE=~/Azule" >> ~/.zprofile`
+### 3. Import azule-functions to run azule commands
 
-bash: `echo "export AZULE=~/Azule" >> ~/.profile`
+For bash run the following command:
 
-fish: `set -gx AZULE ~/Azule`
+```
+echo "source $HOME/Azule/azule-functions" >> ~/.profile
+```
 
+For zsh run the following command:
+
+```
+echo "source $HOME/Azule/azule-functions" >> ~/.zprofile
+```
 
 Note: For changes to take effect, you have to restart your terminal.
 
-### 3. Cloning and Setting Up Azule
-`git clone --recursive https://github.com/Al4ise/Azule $AZULE`
-
-`chmod +x $AZULE/Install`
-
-`$AZULE/Install`
+### 3. Setup Azule
+Run the following command to run the setup:
+```
+setup-azule
+```
 
 ## **Linux/WSL**
-Confirmed to work on Debian
+Working on Ubuntu 20.04
+### 1. Clone Azule to your home directory
+```
+git clone https://github.com/Al4ise/Azule ~/Azule
+```
 
-### 1. Set the $AZULE environment variable
+### 2. Import azule-functions to run azule commands
+For bash run the following command:
 
-zsh: `echo "export AZULE=~/Azule" >> ~/.zprofile`
+```
+echo "source $HOME/Azule/azule-functions" >> ~/.profile
+```
 
-bash: `echo "export AZULE=~/Azule" >> ~/.profile`
+For zsh run the following command:
 
-fish: `set -gx AZULE ~/Azule`
+```
+echo "source $HOME/Azule/azule-functions" >> ~/.zprofile
+```
 
 Note: For changes to take effect, you have to restart your terminal.
 
-### 2. Dependencies
+### 3. Dependencies
 Make sure all the listed dependencies are installed:
 `jq git curl rsync xz-utils unzip zip zstd`
 
-On Debian-based systems, you can run
-`sudo apt install jq git curl rsync xz-utils unzip zip zstd`
+On Debian-based systems, you can run:
+```
+sudo apt install jq git curl rsync xz-utils unzip zip zstd
+```
 
-### 3. Cloning and Setting Up Azule
-`git clone --recursive https://github.com/Al4ise/Azule $AZULE`
-
-`chmod +x $AZULE/Install`
-
-`$AZULE/Install`
+### 4. Setup Azule
+Run the following command to run the setup:
+```
+setup-azule
+```
 
 ## **iOS**
 
 ### Download and Install the deb from [Releases](https://github.com/Al4ise/Azule/releases/latest) on your iOS device
+
+## **Uninstall for MacOS/Linux/WSL**
+
+### 1. Remove azule-functions from your profile
+
+For bash and zsh, open ~/.zprofile and ~/.profile respectively and remove the following line:
+
+`source $HOME/Azule/azule-functions`
+
+### 2. Delete the Azule repo
+```
+rm -rf ~/Azule
+```
