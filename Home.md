@@ -84,7 +84,7 @@ You can get the [latest release here](https://github.com/Al4ise/Azule/releases/l
 
 Note: Initial installation may fail because not all the dependencies are met. Please run through Cydia and install the dependencies before continuing.
 
-## **Uninstall for MacOS/Linux/WSL**
+# **Uninstall (MacOS/Linux/WSL only)**
 
 ### 1. Remove azule-functions from your profile
 
