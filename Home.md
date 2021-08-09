@@ -70,7 +70,19 @@ setup-azule
 
 ## **iOS**
 
-### Download and Install the deb from [Releases](https://github.com/Al4ise/Azule/releases/latest) on your iOS device
+### 1. Add all the repos for the required dependencies
+```
+https://apt.alfhaily.me/
+https://repo.packix.com/
+https://level3tjg.xyz/repo/
+https://apt.bingner.com/
+https://cydia.akemi.ai/
+```
+
+### 2. Download and Install the Azule package
+You can get the [latest release here](https://github.com/Al4ise/Azule/releases/latest).
+
+Note: Initial installation may fail because not all the dependencies are met. Please run through Cydia and install the dependencies before continuing.
 
 ## **Uninstall for MacOS/Linux/WSL**
 
