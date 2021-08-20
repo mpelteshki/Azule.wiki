@@ -59,7 +59,7 @@ Make sure all the listed dependencies are installed:
 
 On Debian-based systems, you can run:
 ```
-sudo apt install jq git curl rsync xz-utils unzip zip libxml2
+sudo apt install jq git curl rsync xz-utils unzip zip libxml2 libc++abi-dev
 ```
 
 ### 4. Setup Azule
