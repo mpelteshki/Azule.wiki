@@ -74,7 +74,7 @@ setup-azule
 ```
 https://apt.alfhaily.me/
 https://repo.packix.com/
-https://level3tjg.xyz/repo/
+https://level3tjg.me/repo/
 https://cydia.akemi.ai/
 ```
 
