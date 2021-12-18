@@ -51,3 +51,7 @@
 25 - Failed zipping/moving iPA
 
 26 - Network Error
+
+27 - Insufficient Arguements
+
+28 - Failed Downloading App
