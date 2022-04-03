@@ -9,51 +9,20 @@
 git clone https://github.com/Al4ise/Azule ~/Azule
 ```
 
-### 3. Import azule-functions to run azule commands
-
-For bash run the following command:
-
+### 3. Add azule as a global command (optional)
 ```
-echo "source $HOME/Azule/azule-functions" >> ~/.profile
-```
-
-For zsh run the following command:
-
-```
-echo "source $HOME/Azule/azule-functions" >> ~/.zprofile
-```
-
-Note: For changes to take effect, you have to restart your terminal.
-
-### 3. Setup Azule
-Run the following command to run the setup:
-```
-setup-azule
+ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
 
 ## **Linux/WSL**
 Working on Ubuntu 20.04
+
 ### 1. Clone Azule to your home directory
 ```
 git clone https://github.com/Al4ise/Azule ~/Azule
 ```
 
-### 2. Import azule-functions to run azule commands
-For bash run the following command:
-
-```
-echo "source $HOME/Azule/azule-functions" >> ~/.profile
-```
-
-For zsh run the following command:
-
-```
-echo "source $HOME/Azule/azule-functions" >> ~/.zprofile
-```
-
-Note: For changes to take effect, you have to restart your terminal.
-
-### 3. Dependencies
+### 2. Dependencies
 Make sure all the listed dependencies are installed:
 `jq git curl rsync xz-utils unzip zip libxml2`
 
@@ -62,10 +31,9 @@ On Debian-based systems, you can run:
 sudo apt install jq git curl rsync xz-utils unzip zip libxml2 libc++abi-dev
 ```
 
-### 4. Setup Azule
-Run the following command to run the setup:
+### 3. Add azule as a global command (optional)
 ```
-setup-azule
+ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
 
 ## **iOS**
@@ -81,15 +49,13 @@ https://cydia.akemi.ai/
 ### 2. Download and Install the Azule package
 You can get the [latest release here](https://github.com/Al4ise/Azule/releases/latest).
 
-Note: Initial installation may fail because not all the dependencies are met. Please install the dependencies before continuing.
+Note: Initial installation may fail because not all the dependencies are met (usually on Procursus-based jailbreaks). Please install the dependencies manually before continuing.
 
 # **Uninstall (MacOS/Linux/WSL only)**
 
-### 1. Remove azule-functions from your profile
+### 1. Remove azule symlink
 
-For bash and zsh, open ~/.zprofile and ~/.profile respectively and remove the following line:
-
-`source $HOME/Azule/azule-functions`
+`rm -rf /usr/local/bin/azule`
 
 ### 2. Delete the Azule repo
 ```
