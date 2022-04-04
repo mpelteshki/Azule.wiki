@@ -11,7 +11,7 @@ git clone https://github.com/Al4ise/Azule ~/Azule
 
 ### 3. Add azule as a global command (optional)
 ```
-ln -sf ~/Azule/azule /usr/local/bin/azule
+sudo ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
 
 ## **Linux/WSL**
@@ -33,7 +33,7 @@ sudo apt install jq git curl rsync xz-utils unzip zip libxml2 libc++abi-dev
 
 ### 3. Add azule as a global command (optional)
 ```
-ln -sf ~/Azule/azule /usr/local/bin/azule
+sudo ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
 
 ## **iOS**
