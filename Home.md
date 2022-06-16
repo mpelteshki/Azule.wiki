@@ -2,14 +2,12 @@
 
 ## **MacOS**
 
-### 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
-
-### 2. Clone Azule to your home directory
+### 1. Clone Azule to your home directory
 ```
 git clone https://github.com/Al4ise/Azule ~/Azule
 ```
 
-### 3. Add azule as a global command (optional)
+### 2. Add azule as a global command (optional)
 ```
 sudo ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
