@@ -20,19 +20,12 @@ Working on Ubuntu 20.04
 git clone https://github.com/Al4ise/Azule ~/Azule
 ```
 
-### 2. Dependencies
-Make sure all the listed dependencies are installed:
-`jq git curl rsync xz-utils unzip zip libxml2`
-
-On Debian-based systems, you can run:
-```
-sudo apt install jq git curl rsync xz-utils unzip zip libxml2 libc++abi-dev
-```
-
-### 3. Add azule as a global command (optional)
+### 2. Add azule as a global command (optional)
 ```
 sudo ln -sf ~/Azule/azule /usr/local/bin/azule
 ```
+
+### 3. Dependencies - Azule will prompt you to install whatever it needs on its first run
 
 ## **iOS**
 
