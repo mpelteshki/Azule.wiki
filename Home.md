@@ -4,7 +4,7 @@
 
 ### 1. Clone Azule to your home directory
 ```
-git clone https://github.com/Al4ise/Azule ~/Azule
+git clone https://github.com/mpelteshki/Azule ~/Azule
 ```
 
 ### 2. Add azule as a global command (optional)
@@ -17,7 +17,7 @@ Working on Ubuntu 20.04
 
 ### 1. Clone Azule to your home directory
 ```
-git clone https://github.com/Al4ise/Azule ~/Azule
+git clone https://github.com/mpelteshki/Azule ~/Azule
 ```
 
 ### 2. Add azule as a global command (optional)
@@ -38,7 +38,7 @@ https://cydia.akemi.ai/
 ```
 
 ### 2. Download and Install the Azule package
-You can get the [latest release here](https://github.com/Al4ise/Azule/releases/latest).
+You can get the [latest release here](https://github.com/mpelteshki/Azule/releases/latest).
 
 Note: Initial installation may fail because not all the dependencies are met (usually on Procursus-based jailbreaks). Please install the dependencies manually before continuing.
 
